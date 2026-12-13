@@ -23,21 +23,21 @@ In financial analysis, comparing a company's share price against its underlying 
 
 ---
 
-## 📈 Project 2: Technology Usage & Demographics Dashboard
+##  Project 2: Technology Usage & Demographics Dashboard
 
 ### Overview
 A three-page interactive dashboard built in **IBM Cognos Analytics** exploring software developer survey data across current usage, future adoption goals, and demographic breakdowns.
 
 ### Dashboard Highlights
-1. **Page 1 — Current Technology Usage:**
+1. **Page 1: Current Technology Usage:**
    * **Top Programming Languages:** JavaScript (14,943), SQL (12,602), HTML/CSS (12,410), TypeScript (10,709), and Python (9,590).
    * **Top Databases:** PostgreSQL, MySQL, SQLite, MongoDB, and Microsoft SQL Server.
    * **Top Cloud Platforms & Web Frameworks:** Dominated by Amazon Web Services (AWS), Microsoft Azure, and Google Cloud, alongside Node.js and React.
-2. **Page 2 — Future Technology Trends:**
+2. **Page 2: Future Technology Trends:**
    * Highlights strong developer interest in **Python, JavaScript, TypeScript, SQL, Go, and Rust**, as well as **PostgreSQL**, **AWS/Azure/Google Cloud**, and **React/Node.js**.
-3. **Page 3 — Respondent Demographics:**
+3. **Page 3: Respondent Demographics:**
    * **Age Distribution:** Largest cohorts in the **25–34** (7,788) and **35–44** (5,149) age brackets, followed by **18–24** (2,988) and **45–54** (2,053).
-   * **Education Level:** Majority hold a **Bachelor's Degree** (8,629) or **Master's Degree** (5,000), followed by Some College/University Study (2,456).
+   * **Education Level:** The majority hold a **Bachelor's Degree** (8,629) or **Master's Degree** (5,000), followed by Some College/University Study (2,456).
    * **Geographic Reach:** Global respondent distribution mapped across North America, Europe, Asia, Africa, and South America.
 
 ### Tools Used
@@ -45,7 +45,7 @@ A three-page interactive dashboard built in **IBM Cognos Analytics** exploring s
 
 ---
 
-## 🚀 How to Run the Python Notebook Locally
+## How to Run the Python Notebook Locally
 
 1. **Clone the repository:**
    ```bash
