@@ -43,7 +43,7 @@ A three-page interactive dashboard built in **IBM Cognos Analytics** exploring s
 ### Tools Used
 * **BI Platform:** IBM Cognos Analytics (Bar charts, column charts, word clouds, treemaps, packed bubble charts, line charts, and geospatial maps).
 
----
+
 
 ## How to Run the Python Notebook Locally
 
